@@ -1,9 +1,10 @@
 import tkinter as tk
 from tkinter import ttk
+from functions import telegram
 
 root = tk.Tk()
 root.title("FastApps")
-root.geometry("600x320")
+root.geometry("600x400")
 
 style = ttk.Style()
 style.theme_use('vista')
@@ -27,7 +28,11 @@ menu_frame.columnconfigure(1, weight=1)
 
 # Стабилизация шрифта для кнопок
 button_font = ("Arial", 10)
+bg = "white"
+relief = "groove"
 
+telegram_btn = tk.Button(menu_frame, text="Download Telegram", command=telegram, font=button_font, bg=bg, relief=relief, width=25, height=4)
+telegram_btn.grid(row=0, column=0, sticky="w", padx=8, pady=8)
 
 
 if __name__ == "__main__":
