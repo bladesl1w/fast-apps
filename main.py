@@ -11,13 +11,14 @@ import tkinter as tk
 from tkinter import ttk
 from functions import (
     telegram, firefox, discord, happ, tg_proxy,
-    vs_code, install_git, makutweaker, 
+    vs_code, install_git, makutweaker, winrar, 
     windhawk, vmware, roblox, steam
   )
 
 root = tk.Tk()
 root.title("FastApps")
-root.geometry("545x475")
+# root.geometry("545x580") If u want added row 5 for added button winrar
+root.geometry("545x485")
 root.attributes("-topmost", True)
 root.resizable(False, False)
 
@@ -35,7 +36,6 @@ title_label.pack(pady=(0,10))
 # Создание рамки "Меню" (LabelFrame)
 menu_frame = ttk.LabelFrame(main_frame, text="Меню")
 menu_frame.pack(fill=tk.BOTH, expand=True, pady=(0, 10))
-
 
 
 button_font = ("Arial", 10)
@@ -115,6 +115,8 @@ VSCode_btn = tk.Button(
     height=height
   ).grid(row=1, column=2, sticky="w", padx=8, pady=8)
 
+line = tk.Frame(menu_frame, height=1, bg="#dcdcdc")
+line.grid(row=2, column=0, columnspan=3, sticky="ew", padx=8, pady=8)
 
 VSCode_btn = tk.Button(
     menu_frame,
@@ -125,7 +127,7 @@ VSCode_btn = tk.Button(
     relief=relief,
     width=width,
     height=height
-  ).grid(row=2, column=0, sticky="w", padx=8, pady=8)
+  ).grid(row=3, column=0, sticky="w", padx=8, pady=8)
 
 git_btn = tk.Button(
     menu_frame,
@@ -136,7 +138,7 @@ git_btn = tk.Button(
     relief=relief,
     width=width,
     height=height
-  ).grid(row=2, column=1, sticky="w", padx=8, pady=8)
+  ).grid(row=3, column=1, sticky="w", padx=8, pady=8)
 
 makutweaker_btn = tk.Button(
     menu_frame,
@@ -147,19 +149,30 @@ makutweaker_btn = tk.Button(
     relief=relief,
     width=width,
     height=height
-  ).grid(row=2, column=2, sticky="w", padx=8, pady=8)
+  ).grid(row=3, column=2, sticky="w", padx=8, pady=8)
 
 
 vmware_btn = tk.Button(
     menu_frame,
-    text="Download VMWare",
+    text="Download VMware",
     command=vmware,
     font=button_font,
     bg=bg,
     relief=relief,
     width=width,
     height=height
-  ).grid(row=3, column=0, sticky="w", padx=8, pady=8)
+  ).grid(row=4, column=0, sticky="w", padx=8, pady=8)
+
+winrar_btn = tk.Button(
+    menu_frame,
+    text="Download WinRAR",
+    command=winrar,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=4, column=1, sticky="w", padx=8, pady=8)
 
 roblox_btn = tk.Button(
     menu_frame,
@@ -170,7 +183,8 @@ roblox_btn = tk.Button(
     relief=relief,
     width=width,
     height=height
-  ).grid(row=3, column=1, sticky="w", padx=8, pady=8)
+  ).grid(row=4, column=2, sticky="w", padx=8, pady=8)
+
 
 steam_btn = tk.Button(
     menu_frame,
@@ -181,7 +195,9 @@ steam_btn = tk.Button(
     relief=relief,
     width=width,
     height=height
-).grid(row=3, column=2, sticky="w", padx=8, pady=8)
+ ).grid(row=5, column=1, sticky="w", padx=8, pady=8)
+
+
 
 
 if __name__ == "__main__":

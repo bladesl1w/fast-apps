@@ -58,6 +58,11 @@ def vs_code():
   webbrowser.open("https://www.mediafire.com/file/87hs5uz2jcv9gzx/VSCodeUserSetup-x64-1.147.0.exe/file")
 
 
+def winrar():
+  """ Скачивает WinRAR """
+  webbrowser.open("https://www.win-rar.com/download.html?&L=0")
+
+
 def install_git():
   """ Устанавливает Git """
   
