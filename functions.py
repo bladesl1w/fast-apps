@@ -21,19 +21,19 @@ def firefox():
   return subprocess.Popen("start https://download.mozilla.org/?product=firefox-stub&os=win&lang=ru", shell=True)
  
   """ Если нужно чтобы файл открывался сам, при скачивании """
-  download_url = "https://download.mozilla.org/?product=firefox-stub&os=win&lang=ru"
-  back_url = "https://www.firefox.com/thanks/"
+  # download_url = "https://download.mozilla.org/?product=firefox-stub&os=win&lang=ru"
+  # back_url = "https://www.firefox.com/thanks/"
   
-  installer_path  = os.path.join(tempfile.gettempdir(), "Firefox_Installer.exe")
+  # installer_path  = os.path.join(tempfile.gettempdir(), "Firefox_Installer.exe")
   
-  try:
-    urllib.request.urlretrieve(download_url, installer_path)
-    subprocess.run([installer_path], check=True)  
-  except Exception:
-    webbrowser.open(back_url)
-  finally:
-    try:
-      if os.path.exists(installer_path):
-        os.remove(installer_path)
-    except OSError:
-      pass
+  # try:
+  #   urllib.request.urlretrieve(download_url, installer_path)
+  #   subprocess.run([installer_path], check=True)  
+  # except Exception:
+  #   webbrowser.open(back_url)
+  # finally:
+  #   try:
+  #     if os.path.exists(installer_path):
+  #       os.remove(installer_path)
+  #   except OSError:
+  #     pass
