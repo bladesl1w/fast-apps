@@ -9,12 +9,17 @@
 
 import tkinter as tk
 from tkinter import ttk
-from functions import telegram, firefox
+from functions import (
+    telegram, firefox, discord, happ, tg_proxy,
+    vs_code, install_git, makutweaker, 
+    windhawk, vmware, roblox, steam
+  )
 
 root = tk.Tk()
 root.title("FastApps")
-root.geometry("600x400")
+root.geometry("545x475")
 root.attributes("-topmost", True)
+root.resizable(False, False)
 
 style = ttk.Style()
 style.theme_use('vista')
@@ -36,6 +41,8 @@ menu_frame.pack(fill=tk.BOTH, expand=True, pady=(0, 10))
 button_font = ("Arial", 10)
 bg = "white"
 relief = "groove"
+width = 18
+height = 4
 
 
 telegram_btn = tk.Button(
@@ -61,7 +68,120 @@ firefox_btn = tk.Button(
   ).grid(row=0, column=1, sticky="w", padx=8, pady=8)
 
 
+discord_btn = tk.Button(
+    menu_frame,
+    text="Download Discord",
+    command=discord,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=0, column=2, sticky="w", padx=8, pady=8)
 
+
+happ_btn = tk.Button(
+    menu_frame,
+    text="Download Happ",
+    command=happ,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=1, column=0, sticky="w", padx=8, pady=8)
+
+
+TGproxy_btn = tk.Button(
+    menu_frame,
+    text="Download tg-proxy",
+    command=tg_proxy,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=1, column=1, sticky="w", padx=8, pady=8)
+
+
+VSCode_btn = tk.Button(
+    menu_frame,
+    text="Download WindHawk",
+    command=windhawk,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=1, column=2, sticky="w", padx=8, pady=8)
+
+
+VSCode_btn = tk.Button(
+    menu_frame,
+    text="Download Visual Studio\nCode",
+    command=vs_code,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=2, column=0, sticky="w", padx=8, pady=8)
+
+git_btn = tk.Button(
+    menu_frame,
+    text="Install Git",
+    command=install_git,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=2, column=1, sticky="w", padx=8, pady=8)
+
+makutweaker_btn = tk.Button(
+    menu_frame,
+    text="Download MakuTweaker",
+    command=makutweaker,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=2, column=2, sticky="w", padx=8, pady=8)
+
+
+vmware_btn = tk.Button(
+    menu_frame,
+    text="Download VMWare",
+    command=vmware,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=3, column=0, sticky="w", padx=8, pady=8)
+
+roblox_btn = tk.Button(
+    menu_frame,
+    text="Download Roblox",
+    command=roblox,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+  ).grid(row=3, column=1, sticky="w", padx=8, pady=8)
+
+steam_btn = tk.Button(
+    menu_frame,
+    text="Download Steam",
+    command=steam,
+    font=button_font,
+    bg=bg,
+    relief=relief,
+    width=width,
+    height=height
+).grid(row=3, column=2, sticky="w", padx=8, pady=8)
 
 
 if __name__ == "__main__":

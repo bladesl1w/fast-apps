@@ -10,7 +10,7 @@ import tempfile
 def telegram():
   """ Скачивает мессенджер Telegram """
   
-  webbrowser.open("start https://telegram.org/dl/desktop/win64")
+  webbrowser.open("https://telegram.org/dl/desktop/win64")
 
 
 def firefox():
