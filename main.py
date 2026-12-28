@@ -1,12 +1,9 @@
 """
-
 Переустановил Windows, а нужные приложения лень скачивать?
-Нажимаешь на кнопку и нужное приложение
-сразу устанавливается, после загрузки в директорию .\Downloads
-
+С этой программой тебе всего лишь, нужно на кнопку и нужное приложение
+скачается сразу же в директорию Downloads
 
 >>> python main.py
-
 """
 
 
@@ -35,14 +32,11 @@ menu_frame = ttk.LabelFrame(main_frame, text="Меню")
 menu_frame.pack(fill=tk.BOTH, expand=True, pady=(0, 10))
 
 
-# Конфигурация сетки внутри LabelFrame
-menu_frame.columnconfigure(0, weight=1)
-menu_frame.columnconfigure(1, weight=1)
 
-# Стабилизация шрифта для кнопок
 button_font = ("Arial", 10)
 bg = "white"
 relief = "groove"
+
 
 telegram_btn = tk.Button(
     menu_frame,
@@ -51,10 +45,9 @@ telegram_btn = tk.Button(
     font=button_font,
     bg=bg,
     relief=relief,
-    width=25,
+    width=18,
     height=4
-  )
-telegram_btn.grid(row=0, column=0, sticky="w", padx=8, pady=8)
+  ).grid(row=0, column=0, sticky="w", padx=8, pady=8)
 
 firefox_btn = tk.Button(
     menu_frame,
@@ -63,10 +56,12 @@ firefox_btn = tk.Button(
     font=button_font,
     bg=bg,
     relief=relief,
-    width=25,
+    width=18,
     height=4
-  )
-firefox_btn.grid(row=0, column=1, sticky="w", padx=8, pady=8)
+  ).grid(row=0, column=1, sticky="w", padx=8, pady=8)
+
+
+
 
 
 if __name__ == "__main__":
