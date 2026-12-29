@@ -104,7 +104,7 @@ TGproxy_btn = tk.Button(
   ).grid(row=1, column=1, sticky="w", padx=8, pady=8)
 
 
-VSCode_btn = tk.Button(
+windhawk_btn = tk.Button(
     menu_frame,
     text="Download WindHawk",
     command=windhawk,
