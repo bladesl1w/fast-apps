@@ -1,1 +1,1 @@
-(screenshot.png)
+![Пример приложения](screenshot.png)
